@@ -1,5 +1,5 @@
 import { StatusBar } from "expo-status-bar";
-import { StyleSheet, Text, View } from "react-native";
+import { Alert, StyleSheet, Text, View, TextInput, TouchableOpacity } from "react-native";
 export default function Trabajador() {
     return(
         <View style={styles.container}>
