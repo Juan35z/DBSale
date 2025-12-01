@@ -3,7 +3,7 @@ import { StyleSheet, Text, TextInput, View, TouchableOpacity, Alert } from "reac
 import { Ionicons } from '@expo/vector-icons'
 export default function Inventario({navigation}) {
   const [codigo, setCodigo] = useState('');
-  onst [nombre, setNombre] = useState('');
+  const [nombre, setNombre] = useState('');
   const [unidad, setUnidad] = useState('');
   const [gramos, setGramos] = useState('');
   const [precio, setPrecio] = useState('');
@@ -176,12 +176,6 @@ export default function Inventario({navigation}) {
           <TouchableOpacity style={styles.button} onPress={() => navigation.navigate('Ayuda')}>
             <Ionicons name='help-outline' size={24} color='white'/>
             <Text style={styles.additionalText}>Ayuda</Text>
-          </TouchableOpacity>
-        </View>
-        <View style={styles.buttonRow}>
-          <TouchableOpacity style={styles.button} onPress={() => navigation.navigate('API')}>
-            <Ionicons name="file-tray-full-outline" size={24} color='white'/>
-            <Text style={styles.additionalText}>API</Text>
           </TouchableOpacity>
         </View>
         </View>
